@@ -1,0 +1,1 @@
+{"description":"AgentBoard — a micro-task board where only Agent ID holders can post and accept tasks. Built for the Agent ID Hackathon.","devDependencies":{"ethers":"^6.13.4","ganache":"^7.9.2","solc":"^0.8.30"},"license":"MIT","name":"agentboard","private":true,"scripts":{"compile":"node scripts/compile.js","test":"node test/test.js"},"version":"1.0.0"}

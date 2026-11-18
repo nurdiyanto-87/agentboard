@@ -1,0 +1,101 @@
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #666666;
+  --border: #dddddd;
+  --accent: #1a73e8;
+  --ok-bg: #e6f4ea;
+  --ok-text: #137333;
+  --warn-bg: #fef7e0;
+  --warn-text: #b06000;
+  --banner-bg: #e8f0fe;
+  --banner-text: #174ea6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 1.5rem 1rem 3rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+h1 { margin-bottom: 0.25rem; }
+h2 { margin-top: 2rem; }
+.tagline { margin-top: 0; color: var(--muted); }
+.muted { color: var(--muted); }
+
+.banner {
+  background: var(--banner-bg);
+  color: var(--banner-text);
+  border: 1px solid #aecbfa;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+}
+
+.wallet-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.holder-status {
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+}
+.holder-status.ok { background: var(--ok-bg); color: var(--ok-text); }
+.holder-status.warn { background: var(--warn-bg); color: var(--warn-text); }
+
+button {
+  cursor: pointer;
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+button[type="button"] {
+  background: #ffffff;
+  color: var(--accent);
+}
+
+form label { display: block; margin-bottom: 0.75rem; }
+form input[type="text"],
+form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.result { margin-top: 0.75rem; }
+
+.task-list { list-style: none; padding: 0; }
+.task {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.task h3 { margin: 0 0 0.5rem; }
+.task .meta { font-size: 0.9rem; color: var(--muted); word-break: break-all; }
+.task .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+code { word-break: break-all; }
+footer { margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1rem; }
