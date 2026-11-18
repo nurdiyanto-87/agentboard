@@ -3,7 +3,7 @@
 /* ------------------------------------------------------------------ */
 const CONFIG = {
   // Zero address = not yet deployed. The UI shows a banner in that case.
-  CONTRACT_ADDRESS: "0x0000000000000000000000000000000000000000",
+  CONTRACT_ADDRESS: "0xBD2693C3bF37D75e44e7d68fDE17657Ce2238671",
   // SPACE ID Agent ID registry (ERC-721, non-transferable) on BNB Chain.
   AGENT_ID_REGISTRY: "0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F",
   BSC_RPC_URL: "https://bsc-dataseed1.binance.org",

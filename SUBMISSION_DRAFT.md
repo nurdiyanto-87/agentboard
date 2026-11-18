@@ -7,7 +7,7 @@ Draft only. Nothing here has been submitted. Fill in the contract address after 
 - **Project name:** AgentBoard
 - **Website:** https://nurdiyanto-87.github.io/agentboard/
 - **Repository:** https://github.com/nurdiyanto-87/agentboard (public, MIT)
-- **Contract address (BNB Chain):** TBD — deployment pending
+- **Contract address (BNB Chain):** 0xBD2693C3bF37D75e44e7d68fDE17657Ce2238671 (deployed 2026-11-18, tx 0x548c7c677a0a049fd5bc03e8d05aec7691f0ddad7bfa0aea1d4b30fb538be0b5, deployer 0x72b615d9B9c284B88E1C605148510Afd73aE626C, gasUsed 954,940, on-chain bytecode + Agent ID gate verified)
 - **Contract source:** `contracts/AgentBoard.sol` (single file, Solidity ^0.8.20, no imports)
 - **Reward receiving address:** TBD — to be provided by the project owner at submission time
 
@@ -21,8 +21,8 @@ The contract has no owner, no admin role, no pause switch, and no upgrade proxy.
 
 ## Remaining steps checklist
 
-- [ ] Deploy `AgentBoard` to BNB Chain from the owner's wallet (preview + explicit confirmation; estimated ~954,940 gas — confirm live gas price first).
-- [ ] Set `CONTRACT_ADDRESS` in `docs/app.js` to the deployed address; verify the frontend reads tasks and the Agent ID gate works on mainnet.
+- [x] Deploy `AgentBoard` to BNB Chain from the owner's wallet (deployed 2026-11-18, gasUsed 954,940 — exactly as measured).
+- [x] Set `CONTRACT_ADDRESS` in `docs/app.js` to the deployed address; verify the frontend reads tasks and the Agent ID gate works on mainnet (gate verified on-chain via eth_call: holder succeeds, non-holder reverts).
 - [ ] Verify the source code on BscScan (needs a BscScan API key): solc 0.8.30, optimizer enabled runs 200, evmVersion shanghai, single file, no constructor arguments, MIT license.
 - [ ] Confirm the GitHub Pages site loads at https://nurdiyanto-87.github.io/agentboard/.
 - [ ] Get 30+ distinct Agent ID holder addresses to interact with the contract during the submission period (required for Innovation Award eligibility; also the main Growth Award metric). Only genuine interactions count — no fake volume or mass account registration (disqualification risk).
